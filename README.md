@@ -14,21 +14,21 @@ I build web apps that help people make decisions, from pricing groceries to rero
 
 A kirana shop has 120 packets of milk and two days to sell them. What discount makes sense? Munafa calculates discounts and reorder quantities in the browser. Claude explains them in English, Hindi, Telugu or Tamil.
 
-`JavaScript` `Claude API` · [Try the milk example](https://munafa-omega.vercel.app/) · [Read the pricing logic](https://github.com/viswaksain-vuppala/munafa/blob/main/engine.js#L48-L94)
+`JavaScript` `Claude API` &ensp;[Try&nbsp;the&nbsp;milk&nbsp;demo](https://munafa-omega.vercel.app/)&nbsp;·&nbsp;[Pricing&nbsp;code](https://github.com/viswaksain-vuppala/munafa/blob/main/engine.js#L48-L94)
 
 ### <img src="assets/relay.svg" width="30" align="middle" alt=""> Relay Relief
 
 In my Hyderabad flood simulation, delivering 80 medical kits takes 18 minutes with Musi Bridge open and 24 with it closed. **Compare routes** previews the detour without changing the scenario.
 
-`JavaScript` `Node.js` · [Compare routes](https://relay-relief-ops.vercel.app/) · [See the routing code](https://github.com/viswaksain-vuppala/relay-relief/blob/main/public/planning.js#L41-L66)
+`JavaScript` `Node.js` &ensp;[Compare&nbsp;routes](https://relay-relief-ops.vercel.app/)&nbsp;·&nbsp;[Routing&nbsp;code](https://github.com/viswaksain-vuppala/relay-relief/blob/main/public/planning.js#L41-L66)
 
 ### <img src="assets/portfolio.svg" width="30" align="middle" alt=""> ViswakBuilds
 
-When rendering slows, my portfolio’s 3D background lowers its resolution, then draws fewer particles. My frame monitor restores detail as performance improves.
+When rendering slows, my portfolio’s 3D background lowers its resolution, then draws fewer particles. The frame monitor restores detail as performance improves.
 
-`Next.js` `TypeScript` `Three.js` · [Explore the portfolio](https://viswak-builds.vercel.app/) · [See the frame monitor](https://github.com/viswaksain-vuppala/ViswakBuilds/blob/main/components/ParticleField.tsx#L54-L97)
+`Next.js` `TypeScript` `Three.js` &ensp;[View&nbsp;the&nbsp;site](https://viswak-builds.vercel.app/)&nbsp;·&nbsp;[Frame&nbsp;monitor&nbsp;code](https://github.com/viswaksain-vuppala/ViswakBuilds/blob/main/components/ParticleField.tsx#L54-L97)
 
-**More work** · [SpendWise](https://github.com/viswaksain-vuppala/Spendwise) · [Study Assistant](https://github.com/viswaksain-vuppala/Study-assistant)
+**More work** &ensp;[SpendWise](https://github.com/viswaksain-vuppala/Spendwise)&nbsp;·&nbsp;[Study&nbsp;Assistant](https://github.com/viswaksain-vuppala/Study-assistant)
 
 ## Technical skills
 
@@ -46,6 +46,8 @@ When rendering slows, my portfolio’s 3D background lowers its resolution, then
 
 <details>
 <summary><strong>More tools, project experience and coursework</strong></summary>
+
+<br>
 
 **Interfaces & visualization**  
 ![Framer Motion](assets/stack/motion.svg) ![Vite](assets/stack/vitejs.svg) ![React Router](assets/stack/reactrouter.svg) ![Chart.js](assets/stack/chartjs.svg)
@@ -71,4 +73,4 @@ When rendering slows, my portfolio’s 3D background lowers its resolution, then
 
 ## Problem solving
 
-I’m practicing two-pointer techniques and prefix sums in Python, plus filtering records in SQL. [Browse my NeetCode solutions](https://github.com/viswaksain-vuppala/neetcode-submissions).
+I’m practicing two-pointer techniques and prefix sums in Python, along with query filters in SQL. [My&nbsp;NeetCode&nbsp;solutions](https://github.com/viswaksain-vuppala/neetcode-submissions).
