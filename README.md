@@ -2,7 +2,7 @@
 
 # Viswak Sain Vuppala
 
-I build web apps that help people make decisions, from pricing groceries to rerouting deliveries. I’m a **B.Tech Computer Science Engineering** student specializing in **Generative AI** at Aurora Deemed To Be University, Hyderabad.
+I build at the intersection of software engineering, artificial intelligence, and real-world problem-solving. I’m a **B.Tech Computer Science Engineering** student specializing in **Generative AI** at Aurora Deemed To Be University, Hyderabad.
 
 **Open to internships in full-stack development and applied AI.**
 
