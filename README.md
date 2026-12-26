@@ -71,6 +71,4 @@ When rendering slows, my portfolio’s 3D background lowers its resolution, then
 
 </details>
 
-## Problem solving
 
-I’m practicing two-pointer techniques and prefix sums in Python, along with query filters in SQL. [My&nbsp;NeetCode&nbsp;solutions](https://github.com/viswaksain-vuppala/neetcode-submissions).
